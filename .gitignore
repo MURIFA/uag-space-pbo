@@ -1,0 +1,23 @@
+# Hasil build Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# File konfigurasi lokal NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# File kompilasi Java & log
+*.class
+*.log
+
+# File sistem operasi (Windows / macOS)
+Thumbs.db
+.DS_Store
