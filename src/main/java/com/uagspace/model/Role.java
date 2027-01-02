@@ -8,6 +8,4 @@ package com.uagspace.model;
  *
  * @author USER
  */
-public class Role {
-    
-}
+public enum Role { MAHASISWA, DOSEN, ADMIN }

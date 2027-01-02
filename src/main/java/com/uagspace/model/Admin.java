@@ -8,6 +8,9 @@ package com.uagspace.model;
  *
  * @author USER
  */
-public class Admin {
-    
+public class Admin extends User {
+    public Admin(String id, String nama, String pwd) {
+        super(id, nama, pwd, Role.ADMIN, null);
+    }
+    @Override public String getLabelRole() { return "Admin"; }
 }

@@ -8,6 +8,9 @@ package com.uagspace.model;
  *
  * @author USER
  */
-public class Mahasiswa {
-    
+public class Mahasiswa extends User {
+    public Mahasiswa(String id, String nama, String pwd, ProdiPeminjam prodi) {
+        super(id, nama, pwd, Role.MAHASISWA, prodi);
+    }
+    @Override public String getLabelRole() { return "Mahasiswa"; }
 }

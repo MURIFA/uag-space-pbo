@@ -8,6 +8,9 @@ package com.uagspace.model;
  *
  * @author USER
  */
-public class Dosen {
-    
+public class Dosen extends User {
+    public Dosen(String id, String nama, String pwd, ProdiPeminjam prodi) {
+        super(id, nama, pwd, Role.DOSEN, prodi);
+    }
+    @Override public String getLabelRole() { return "Dosen"; }
 }

@@ -4,6 +4,14 @@
  */
 package com.uagspace.view.auth;
 
+import com.uagspace.config.Session;
+import com.uagspace.dao.UserDAO;
+import com.uagspace.model.User;
+import com.uagspace.util.UITheme;
+import com.uagspace.view.dashboard.MainDashboardFrame;
+import java.awt.*;
+import javax.swing.*;
+
 /**
  *
  * @author USER
